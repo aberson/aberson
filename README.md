@@ -1,6 +1,7 @@
 ## Abraham Robison
 
-**AI enablement for finance, and agentic engineering.** I help finance organizations put AI
+**I build the systems that let people and coding agents ship reliably: gated pipelines,
+independent review, evaluation. Ex-Google Treasury.** I help finance organizations put AI
 to work, and I design and ship agentic, full-stack AI systems — autonomous, judge-gated,
 cost-aware — grounded in real financial work: treasury, forecasting, portfolio, risk, and valuation.
 

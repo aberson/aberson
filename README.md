@@ -22,7 +22,7 @@ large-scale finance operations.
 
 ### Latest release: Skill Mesh v3
 
-[Skill Mesh v3.0.2](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2) is the latest
+[Skill Mesh v3.0.4](https://github.com/aberson/skill-mesh/releases/tag/v3.0.4) is the latest
 release. The catalog now holds 47 skills for Claude Code, with 45 also packaged for OpenAI Codex
 (GitHub Copilot support is deprecated; v3.0.0 was its last release).
 Shared behavior contracts connect planning, implementation, independent review, and
@@ -42,9 +42,6 @@ session continuity. Separate utility projects support retrieval, evidence, and v
 - **[measure-twice](https://github.com/aberson/measure-twice)** — a local benchmarking toolkit for deciding which model should do which job with measurements instead of assertions: author suites, sweep them across a model roster, score through calibrated instruments, and keep an evidence ledger that ties every routing claim to the run behind it — or honestly marks it `ASSERTED`. *Python, stdlib-only core, `mypy --strict`.*
 - **[citation-needed](https://github.com/aberson/citation-needed)** — gives every design choice buried in an LLM-facing file (skills, rules, `CLAUDE.md`, plans) a citation trail — research literature first, workspace provenance second — plus an anchored 0–100 score and a corpus that compounds across reviews. Reviews are read-only toward their targets; the CLI never calls an LLM. *Python, SQLite/FTS5.*
 - **Pipeline utilities** — separate local-first tools for inspection and coordination: [tripwire](https://github.com/aberson/tripwire), [changed-check](https://github.com/aberson/changed-check), [heads-up](https://github.com/aberson/heads-up), [paper-trail](https://github.com/aberson/paper-trail), [find-again](https://github.com/aberson/find-again), [same-page](https://github.com/aberson/same-page), and [mesh-lens](https://github.com/aberson/mesh-lens). The [v3 integration table](https://github.com/aberson/skill-mesh#how-utility-projects-are-used) distinguishes actual callers, optional helpers, and deferred hookups; not every utility is installed or wired by the skill release. *Python.*
-- **[shake_spear](https://github.com/aberson/shake_spear)** — a markdown-first creative-writing workshop: a stdlib-only `ss` CLI that scaffolds and manages independent story projects, with AI as coach and continuity assistant. The product is plain-markdown files on disk — no web app, no database, no API. *Python.*
-- **[applied_learning](https://github.com/aberson/applied_learning)** — hands-on ML ramps (diffusion, knowledge distillation) with runnable notebooks; distillation tied to real cost reduction. *Jupyter.*
-- **[walkies](https://github.com/aberson/walkies)** — a native dog-walking decision app fusing weather, air quality, and pavement temperature into a go/no-go verdict. *React Native, TypeScript.*
 
 ### Writing
 
